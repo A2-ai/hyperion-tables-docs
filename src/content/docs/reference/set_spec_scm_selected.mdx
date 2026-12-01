@@ -1,0 +1,84 @@
+---
+title: "Set selected candidate options for a ScmSummarySpec"
+description: "`set_spec_scm_selected()` controls how the candidate each round selected is shown in the summary table. Operates on `ScmSummarySpec` only."
+sidebar:
+  label: "set_spec_scm_selected"
+pagefind: true
+---
+
+## Description
+
+`set_spec_scm_selected()` controls how the candidate each round selected
+is shown in the summary table. Operates on `ScmSummarySpec` only.
+
+
+
+
+
+
+## Usage
+
+```r
+set_spec_scm_selected(
+  spec,
+  ...,
+  column = NULL,
+  bold = NULL,
+  selected_only = NULL
+)
+```
+
+## Arguments
+
+<div class="arg-table">
+<table>
+<thead>
+<tr><th>Argument</th><th>Description</th></tr>
+</thead>
+<tbody>
+<tr>
+<td><code>spec</code></td>
+<td>A ScmSummarySpec object.</td>
+</tr>
+<tr>
+<td><code>...</code></td>
+<td>Not used.</td>
+</tr>
+<tr>
+<td><code>column</code></td>
+<td>Logical. If TRUE, the table has a Round Result column that reads "added" or "dropped" on the selected candidate's row.</td>
+</tr>
+<tr>
+<td><code>bold</code></td>
+<td>Logical. If TRUE, the selected candidate's row is rendered in bold.</td>
+</tr>
+<tr>
+<td><code>selected_only</code></td>
+<td>Logical. If TRUE, the table shows only the selected candidates, with the rounds grouped by direction.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+
+## Value
+
+Modified spec.
+
+
+
+## Examples
+
+```r
+spec <- scm_summary_spec() |>
+  set_spec_scm_selected(bold = TRUE)
+# Only the selected candidates
+spec <- scm_summary_spec() |>
+  set_spec_scm_selected(selected_only = TRUE)
+```
+
+## See Also
+
+[`get_spec_scm_selected()`](../get_spec_scm_selected/).
+
+

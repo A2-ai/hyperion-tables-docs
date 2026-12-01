@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "hyperion-tables-docs",
+      "runtimeExecutable": "env",
+      "runtimeArgs": ["ASTRO_TELEMETRY_DISABLED=1", "bun", "--bun", "run", "dev", "--port", "4322"],
+      "port": 4322
+    }
+  ]
+}

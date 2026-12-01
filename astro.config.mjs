@@ -29,6 +29,7 @@ export default defineConfig({
             { label: "Parameter Tables", slug: "articles/parameter-tables" },
             { label: "Comparison Tables", slug: "articles/comparison-tables" },
             { label: "Summary Tables", slug: "articles/summary-tables" },
+            { label: "SCM Tables", slug: "articles/scm-tables" },
             { label: "Customizing Table Renders", slug: "articles/table-rendering" }
           ]
         }
@@ -44,16 +45,19 @@ export default defineConfig({
           items: [
             { label: "TableSpec", slug: "reference/tablespec" },
             { label: "SummarySpec", slug: "reference/summaryspec" },
+            { label: "ScmSummarySpec", slug: "reference/scmsummaryspec" },
             { label: "SectionOptions", slug: "reference/sectionoptions" },
             { label: "CIOptions", slug: "reference/cioptions" },
-            { label: "ParameterNameOptions", slug: "reference/parameternameoptions" }
+            { label: "ParameterNameOptions", slug: "reference/parameternameoptions" },
+            { label: "ScmSelectedOptions", slug: "reference/scmselectedoptions" }
           ]
         },
         {
           label: "Spec Presets",
           collapsed: true,
           items: [
-            { label: "parameter_table_spec", slug: "reference/parameter_table_spec" }
+            { label: "parameter_table_spec", slug: "reference/parameter_table_spec" },
+            { label: "scm_summary_spec", slug: "reference/scm_summary_spec" }
           ]
         },
         {
@@ -98,6 +102,8 @@ export default defineConfig({
             { label: "get_spec_parameter_sections", slug: "reference/get_spec_parameter_sections" },
             { label: "get_spec_pvalue", slug: "reference/get_spec_pvalue" },
             { label: "get_spec_remove_unrun", slug: "reference/get_spec_remove_unrun" },
+            { label: "get_spec_scm_rounds", slug: "reference/get_spec_scm_rounds" },
+            { label: "get_spec_scm_selected", slug: "reference/get_spec_scm_selected" },
             { label: "get_spec_section_filter", slug: "reference/get_spec_section_filter" },
             { label: "get_spec_sections", slug: "reference/get_spec_sections" },
             { label: "get_spec_sigfig", slug: "reference/get_spec_sigfig" },
@@ -126,6 +132,8 @@ export default defineConfig({
             { label: "set_spec_parameter_names", slug: "reference/set_spec_parameter_names" },
             { label: "set_spec_pvalue", slug: "reference/set_spec_pvalue" },
             { label: "set_spec_remove_unrun", slug: "reference/set_spec_remove_unrun" },
+            { label: "set_spec_scm_rounds", slug: "reference/set_spec_scm_rounds" },
+            { label: "set_spec_scm_selected", slug: "reference/set_spec_scm_selected" },
             { label: "set_spec_section_filter", slug: "reference/set_spec_section_filter" },
             { label: "set_spec_sections", slug: "reference/set_spec_sections" },
             { label: "set_spec_sigfig", slug: "reference/set_spec_sigfig" },

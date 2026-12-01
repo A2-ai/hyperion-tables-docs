@@ -1,0 +1,64 @@
+---
+title: "Summary specification for SCM run summary tables"
+description: "A child class of SummarySpec for the run summary table of a stepwise covariate modeling (SCM) process."
+sidebar:
+  label: "ScmSummarySpec"
+pagefind: true
+---
+
+## Description
+
+A child class of [SummarySpec](../summaryspec/) for the run summary table of a stepwise
+covariate modeling (SCM) process. Use [`scm_summary_spec()`](../scm_summary_spec/) to create one.
+
+
+
+
+
+
+## Usage
+
+```r
+ScmSummarySpec(
+  show_all_covariates = FALSE,
+  selected = ScmSelectedOptions(),
+  rounds = NULL,
+  other_section_label = "Other",
+  ...
+)
+```
+
+## Arguments
+
+<div class="arg-table">
+<table>
+<thead>
+<tr><th>Argument</th><th>Description</th></tr>
+</thead>
+<tbody>
+<tr>
+<td><code>show_all_covariates</code></td>
+<td>Logical. If TRUE, the Description column also lists the covariates in each fit's model, after what the fit added or dropped. Default `FALSE`.</td>
+</tr>
+<tr>
+<td><code>selected</code></td>
+<td>A [`ScmSelectedOptions()`](../scmselectedoptions/) object controlling how the candidate each round selected is shown. Prefer [`set_spec_scm_selected()`](../set_spec_scm_selected/) in a pipe for user-facing code.</td>
+</tr>
+<tr>
+<td><code>rounds</code></td>
+<td>Rounds to show: `NULL` (the default) for every round; a character vector of round names (`"forward_round1"`) and directions (`"forward"`, `"backward"`); or `"none"` for no round, which leaves only the milestones. Prefer [`set_spec_scm_rounds()`](../set_spec_scm_rounds/) in a pipe for user-facing code.</td>
+</tr>
+<tr>
+<td><code>other_section_label</code></td>
+<td>Section label for models matching no round.</td>
+</tr>
+<tr>
+<td><code>...</code></td>
+<td>Arguments passed to [`SummarySpec()`](../summaryspec/). Those not given take the SCM table defaults: no title, the fits tagged `"scm"`, the columns Reference, Description, OFV, dOFV and p-value, and no footnotes.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+
+

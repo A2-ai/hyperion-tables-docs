@@ -23,6 +23,7 @@ managed by hyperion/pharos.
 S7 classes for configuring table output:
 - [TableSpec](../tablespec/) - Configuration for parameter tables
 - [SummarySpec](../summaryspec/) - Configuration for run summary tables
+- [ScmSummarySpec](../scmsummaryspec/) - Configuration for SCM run summary tables, a SummarySpec
 - [CIOptions](../cioptions/) - Confidence interval display options
 - [ParameterNameOptions](../parameternameoptions/) - Parameter name display options
 
@@ -141,6 +142,18 @@ Functions for comparing models:
 - [`compare_with()`](../compare_with/) - Join parameter data for side-by-side comparison
 - [`add_model_lineage()`](../add_model_lineage/) - Attach lineage for conditional LRT display
 - [`add_summary_info()`](../add_summary_info/) - Attach summary info for table footnotes
+
+
+
+## Stepwise Covariate Modeling
+
+A run summary table of an SCM process, from the lineage `hyperion::get_scm_lineage()` builds:
+- [`scm_summary_spec()`](../scm_summary_spec/) - ScmSummarySpec preset with a section per round
+- [`set_spec_scm_selected()`](../set_spec_scm_selected/) - Set how the table shows the candidate each round selected
+- [`get_spec_scm_selected()`](../get_spec_scm_selected/) - Get those options from an SCM spec
+- [ScmSelectedOptions](../scmselectedoptions/) - The options that modifier builds
+- [`set_spec_scm_rounds()`](../set_spec_scm_rounds/) - Set the rounds the table shows
+- [`get_spec_scm_rounds()`](../get_spec_scm_rounds/) - Get the rounds the table shows
 
 
 

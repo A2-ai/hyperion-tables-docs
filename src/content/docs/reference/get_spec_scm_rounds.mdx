@@ -1,0 +1,69 @@
+---
+title: "Get SCM rounds from a ScmSummarySpec"
+description: "`get_spec_scm_rounds()` returns the rounds the summary table shows, or NULL when every round is shown. Operates on `ScmSummarySpec` only."
+sidebar:
+  label: "get_spec_scm_rounds"
+pagefind: true
+---
+
+## Description
+
+`get_spec_scm_rounds()` returns the rounds the summary table shows, or
+NULL when every round is shown. Operates on `ScmSummarySpec` only.
+
+
+
+
+
+
+## Usage
+
+```r
+get_spec_scm_rounds(spec, ...)
+```
+
+## Arguments
+
+<div class="arg-table">
+<table>
+<thead>
+<tr><th>Argument</th><th>Description</th></tr>
+</thead>
+<tbody>
+<tr>
+<td><code>spec</code></td>
+<td>A ScmSummarySpec object.</td>
+</tr>
+<tr>
+<td><code>...</code></td>
+<td>Not used.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+
+## Value
+
+Character vector of rounds, or NULL.
+
+
+
+## Examples
+
+```r
+spec <- scm_summary_spec()
+get_spec_scm_rounds(spec)
+```
+### Output
+
+```
+NULL
+```
+
+
+## See Also
+
+[`set_spec_scm_rounds()`](../set_spec_scm_rounds/).
+
+

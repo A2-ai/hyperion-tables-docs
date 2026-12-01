@@ -171,3 +171,24 @@ tree |>
 ```
 
 ![](/figures/summary-tables/unnamed-chunk-9-1.png)
+
+## Stepwise Covariate Modeling
+
+`scm_summary_spec()` summarizes a stepwise covariate modeling (SCM)
+process, with a section per round. Apply it to the lineage from
+`hyperion::get_scm_lineage()`. See the `scm-tables` vignette for its
+options.
+
+``` r
+scm_root <- system.file(package = "hyperion")
+scm <- file.path(scm_root, "scm-complete", "scm", "1001scm.toml")
+options(hyperion.config_dir = scm_root)
+
+scm |>
+  hyperion::get_scm_lineage() |>
+  apply_summary_spec(scm_summary_spec(title = "Covariate search")) |>
+  make_summary_table() |>
+  render_to_image()
+```
+
+![](/figures/summary-tables/scm-summary-1.png)
